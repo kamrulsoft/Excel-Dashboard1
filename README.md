@@ -8,7 +8,8 @@
 ## 🖼️ Dashboard Preview
 
 <p align="center">
-  <img src="assets/sales-tracker-dashboard.png" alt="Sales Tracker Dashboard - Power BI" width="100%">
+<img width="1046" height="555" alt="sales-tracker-dashboard" src="https://github.com/user-attachments/assets/65aab5e6-fb04-4aab-9616-e04a0af95e9d" />
+
 </p>
 
 ---
